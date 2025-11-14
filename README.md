@@ -1,7 +1,7 @@
 ## Hi there 👋, this is Peng :)
 
 > [!note]
-> _**I'm about to attend the University of Trento to pursue a doctorate under the supervision of Prof. Nicu Sebe.**_
+> _**I'm now a Ph.D. student at the [University of Trento](https://www.unitn.it/en) under the supervision of Prof. [Nicu Sebe](https://scholar.google.it/citations?user=stFCYOAAAAAJ).**_
 
 ### My Accounts 🆔
 
