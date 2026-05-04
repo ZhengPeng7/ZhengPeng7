@@ -27,19 +27,19 @@
 
 ### GitHub Stats 📈
 
-<p align="left"> <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ZhengPeng7&show_icons=true&theme=midnight-purple" alt="ZhengPeng7" /> </p>
+<p align="left"> <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=ZhengPeng7&show_icons=true&theme=material-palenight" alt="ZhengPeng7" /> </p>
 
 <a href="https://github.com/ZhengPeng7/BiRefNet">
-    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=BiRefNet&theme=midnight-purple" />
+    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=BiRefNet&theme=material-palenight" />
 </a>
 <a href="https://github.com/ZhengPeng7/GCoNet_plus">
-    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=GCoNet_plus&theme=midnight-purple" />
+    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=GCoNet_plus&theme=material-palenight" />
 </a>
 <a href="https://github.com/ZhengPeng7/GLCNet">
-    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=GLCNet&theme=midnight-purple" />
+    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=GLCNet&theme=material-palenight" />
 </a>
 <a href="https://github.com/ZhengPeng7/motion_magnification_learning-based">
-    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=motion_magnification_learning-based&theme=midnight-purple" />
+    <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=ZhengPeng7&repo=motion_magnification_learning-based&theme=material-palenight" />
 </a>
 
 
