@@ -30,7 +30,7 @@
 <p align="left"> <img src="https://github-stats-extended.vercel.app/api?username=ZhengPeng7&show_icons=true&theme=material-palenight" alt="ZhengPeng7" /> </p>
 
 <a href="https://github.com/ZhengPeng7/BiRefNet-V2">
-    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=ZhengPeng7&repo=BiRefNet-V2&theme=material-palenight" />
+    <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=ZhengPeng7&repo=BiRefNet2&theme=material-palenight" />
 </a>
 <a href="https://github.com/ZhengPeng7/BiRefNet">
     <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=ZhengPeng7&repo=BiRefNet&theme=material-palenight" />
